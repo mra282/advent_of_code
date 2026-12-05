@@ -26,7 +26,7 @@ cd 2026/day_1
 python main.py
 ```
 
-Other solutions may use `go run`, `node`, or another language-specific command.
+Other solutions may use `go run` or another language-specific command.
 
 ## Inputs
 
@@ -36,5 +36,4 @@ Puzzle input is stored in `input.txt` when included. Inputs are unique to each A
 
 - Python
 - Go
-- Node.js
 - Other languages explored while solving future puzzles
